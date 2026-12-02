@@ -1,1 +1,0 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/api/todoapi.ts","./src/components/edittodomodal.tsx","./src/components/filterbar.tsx","./src/components/statsbar.tsx","./src/components/todoform.tsx","./src/components/todoitem.tsx","./src/types/todo.ts","./src/utils/date.ts"],"version":"5.9.3"}
