@@ -168,7 +168,7 @@ Base URL: `/api`
 ### Example: Create Todo (`POST /api/todos`)
 
 Request:
-```json
+json
 {
   "title": "Submit internship task",
   "description": "Push code to GitHub and verify setup steps",
@@ -176,10 +176,8 @@ Request:
   "category": "Internship",
   "due_date": "2026-12-09"
 }
-```
 
-Response (`201 Created`):
-```json
+Response (`201 Created`):json
 {
   "todo": {
     "id": "550e8400-e29b-41d4-a716-446655440000",
@@ -193,4 +191,3 @@ Response (`201 Created`):
     "updated_at": "2026-12-02T06:00:00.000Z"
   }
 }
-```
